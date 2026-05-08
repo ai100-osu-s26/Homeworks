@@ -6,7 +6,7 @@ Follow the below steps, and prepare a document answering the questions. **Submit
 
 ## Submission Format
 
-Please follow the submission format outlined [here](../../submission-format.md).
+Please follow the submission format outlined [here](../submission-format.md).
 
 ## Chatbot failure modes
 

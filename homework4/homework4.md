@@ -10,7 +10,7 @@ If you encounter errors while working with Google Colab, refer to the Troublesho
 
 ## Submission Format
 
-Please follow the submission format outlined [here](../../submission-format.md).
+Please follow the submission format outlined [here](../submission-format.md).
 
 ## Generating captions
 

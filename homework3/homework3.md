@@ -4,7 +4,7 @@ In this homework, you’ll explore the capabilities and limitations of some trad
 
 ## Submission Format
 
-Please follow the submission format outlined [here](../../submission-format.md).
+Please follow the submission format outlined [here](../submission-format.md).
 
 ## Assignment
 
